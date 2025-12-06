@@ -1,0 +1,6 @@
+2025-01-01 10:20:33 INFO User logged in
+2025-01-01 10:21:02 ERROR Failed to connect to database
+2025-01-01 10:22:10 WARNING Disk space low
+2025-01-01 10:23:11 INFO User clicked dashboard
+2025-01-01 10:24:55 ERROR API timeout
+2025-01-01 10:25:33 INFO User logged out
